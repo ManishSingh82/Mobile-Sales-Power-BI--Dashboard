@@ -103,7 +103,7 @@ This dashboard enables stakeholders to:
 
 ---
 
-## 📷 Dashboard Screenshots
+## Dashboard Screenshots
 ![Mobile Sales Dashboard](Dashboard.png)
 ![Same Period Comparison](Same_Period_Dashboard.png)
 <img width="1351" height="757" alt="Same Period Sales Dashboard" src="https://github.com/user-attachments/assets/d63fa2c7-dd4a-4b23-ad3a-1fa14ac6e306" />
@@ -114,14 +114,14 @@ This dashboard enables stakeholders to:
 
 ---
 
-## ▶️ How to Use
+## How to Use
 1. Download the `.pbix` file
 2. Open it in **Power BI Desktop**
 3. Use slicers and filters to explore insights interactively
 
 ---
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 - Forecasting using time series analysis
 - Customer segmentation
 - Profit and margin analysis
@@ -129,7 +129,7 @@ This dashboard enables stakeholders to:
 
 ---
 
-## 👤 Author
+##  Author
 **Manish Singh**  
 Data Analyst |  
 
